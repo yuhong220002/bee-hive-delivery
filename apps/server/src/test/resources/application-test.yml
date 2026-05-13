@@ -1,0 +1,52 @@
+micronaut:
+  server:
+    port: -1
+  security:
+    enabled: true
+    authentication: bearer
+    token:
+      jwt:
+        signatures:
+          secret:
+            generator:
+              secret: test-secret-key-change-me-change-me
+        generator:
+          access-token:
+            expiration: 3600
+
+datasources:
+  default:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+    dialect: H2
+    schema-generate: CREATE_DROP
+
+flyway:
+  datasources:
+    default:
+      enabled: false
+
+jpa:
+  default:
+    entity-scan:
+      packages: "com.xiaoyi"
+    properties:
+      hibernate:
+        hbm2ddl:
+          auto: create-drop
+        dialect: org.hibernate.dialect.H2Dialect
+
+auth:
+  default-admin:
+    enabled: true
+    username: admin
+    password: admin123
+    nickname: Super Admin
+    role: super_admin
+    status: active
+
+juzi:
+  internal-ai:
+    default-model-code: test-model

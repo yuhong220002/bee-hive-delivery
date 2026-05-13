@@ -1,0 +1,76 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+*.tsbuildinfo
+
+# Turborepo
+.turbo/
+
+# Testing
+coverage/
+*.lcov
+
+# Next.js / Web build outputs
+.next/
+out/
+build/
+dist/
+
+# Production
+*.log
+
+# Misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# Debug / Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env files
+.env
+.env.*.local
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Vercel
+.vercel
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.manual/
+.cursor/
+.iml
+.project
+.classpath
+.factorypath
+.settings/
+
+# Java / Gradle / Micronaut
+.gradle/
+**/build/
+**/out/
+**/target/
+**/logs/
+**/tmp/
+**/bin/
+**/application-dev.yml
+
+# OS / Tooling
+.cache/
+**/.DS_Store
+**/.idea/
+**/.vscode/
+
+# Viber
+.claude

@@ -1,0 +1,11 @@
+{
+  "name": "@xiaoyi/server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "./gradlew build",
+    "dev": "./gradlew run",
+    "test": "./gradlew test",
+    "clean": "./gradlew clean"
+  }
+}

@@ -1,0 +1,132 @@
+micronaut:
+  application:
+    name: xiaoyi-gen2-api
+  server:
+    port: ${SERVER_PORT:12900}
+    default-charset: UTF-8
+    cors:
+      enabled: ${CORS_ENABLED:false}
+      configurations:
+        web:
+          allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000}
+          allowed-methods: [GET, POST, PUT, DELETE, PATCH, OPTIONS]
+          allowed-headers: [Content-Type, Authorization, X-Requested-With, Accept, Origin]
+          allow-credentials: true
+  
+  security:
+    enabled: true
+    authentication: bearer
+    token:
+      jwt:
+        signatures:
+          secret:
+            generator:
+              secret: ${JWT_SECRET:change_me_change_me_change_me_change_me_at_least_32_chars}
+        generator:
+          access-token:
+            expiration: ${JWT_EXPIRATION:86400}
+
+  executors:
+    default:
+      type: fixed
+      nThreads: ${EXEC_THREADS:8}
+
+datasources:
+  default:
+    url: ${JDBC_URL:jdbc:postgresql://localhost:5432/xiaoyi_gen2_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:change_me}
+    driver-class-name: org.postgresql.Driver
+    db-type: postgres
+    dialect: POSTGRES
+    schema-generate: NONE
+    hikari:
+      maximum-pool-size: ${DB_POOL_MAX:20}
+      minimum-idle: ${DB_POOL_IDLE:8}
+      connection-timeout: ${DB_POOL_CONNECTION_TIMEOUT_MS:15000}
+      max-lifetime: ${DB_POOL_MAX_LIFETIME_MS:1800000}
+      idle-timeout: ${DB_POOL_IDLE_TIMEOUT_MS:300000}
+      validation-timeout: ${DB_POOL_VALIDATION_TIMEOUT_MS:5000}
+      keepalive-time: ${DB_POOL_KEEPALIVE_TIME_MS:300000}
+      transaction-isolation: TRANSACTION_READ_COMMITTED
+
+flyway:
+  datasources:
+    default:
+      enabled: ${FLYWAY_ENABLED:true}
+      baseline-on-migrate: ${FLYWAY_BASELINE_ON_MIGRATE:true}
+
+jpa:
+  default:
+    entity-scan:
+      packages: 'com.xiaoyi'
+    properties:
+      hibernate:
+        hbm2ddl:
+          auto: ${HIBERNATE_DDL:none}
+        show_sql: ${SHOW_SQL:false}
+        format_sql: true
+
+endpoints:
+  all:
+    enabled: false
+  health:
+    enabled: true
+    sensitive: false
+    details-visible: ANONYMOUS
+  info:
+    enabled: false
+
+logger:
+  levels:
+    io.micronaut: INFO
+    com.xiaoyi: ${LOG_LEVEL:DEBUG}
+
+ai:
+  service:
+    url: ${AI_SERVICE_URL:http://localhost:6780}
+
+juzi:
+  api:
+    base-url: ${JUZI_API_URL:https://aa-hub.ddregion.com}
+  internal-ai:
+    default-model-code: ${JUZI_DEFAULT_MODEL_CODE:deepseek-chat}
+    default-system-prompt: ${JUZI_DEFAULT_SYSTEM_PROMPT:"你是一个智能助手，请用简洁、友好的语言回答用户的问题。"}
+    default-max-history-messages: ${JUZI_DEFAULT_MAX_HISTORY_MESSAGES:20}
+    fallback-error-message: ${JUZI_FALLBACK_ERROR_MESSAGE:"抱歉，服务暂时不可用，请稍后重试。"}
+    default-temperature: ${JUZI_DEFAULT_TEMPERATURE:0.7}
+    default-max-tokens: ${JUZI_DEFAULT_MAX_TOKENS:2048}
+
+wework:
+  base-url: ${WEWORK_API_URL:}
+
+sms:
+  dry-run: ${SMS_DRY_RUN:true}
+
+youzan:
+  auth-url: ${YOUZAN_AUTH_URL:https://open.youzanyun.com/auth/token}
+  api-base-url: ${YOUZAN_API_BASE_URL:https://open.youzanyun.com/api}
+  connect-timeout-seconds: ${YOUZAN_CONNECT_TIMEOUT_SECONDS:10}
+  read-timeout-seconds: ${YOUZAN_READ_TIMEOUT_SECONDS:30}
+
+auth:
+  default-admin:
+    enabled: ${ADMIN_ENABLED:true}
+    username: ${ADMIN_USER}
+    password: ${ADMIN_PASSWORD}
+    nickname: Super Admin
+    role: super_admin
+    status: active
+
+inbox:
+  enabled: ${INBOX_ENABLED:true}
+  write:
+    enabled: ${INBOX_WRITE_ENABLED:true}
+  gating:
+    enabled: ${INBOX_GATING_ENABLED:true}
+  websocket:
+    auth-timeout: 5s
+    heartbeat-interval: 25s
+    idle-timeout: 2m
+    maintenance-interval: 1s
+    replay-buffer-size: 200

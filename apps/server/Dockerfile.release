@@ -1,0 +1,16 @@
+ARG RUNTIME_BASE_IMAGE=xiaoyifly/gen2-server-runtime-base:20260316-1
+FROM ${RUNTIME_BASE_IMAGE}
+
+WORKDIR /app
+
+COPY --chown=xiaoyifly:xiaoyifly app/ /app/
+COPY --chown=xiaoyifly:xiaoyifly entrypoint.sh /entrypoint.sh
+
+RUN chmod +x /entrypoint.sh /app/bin/xiaoyi-gen2-server && mkdir -p /app/logs
+
+USER xiaoyifly
+
+EXPOSE 29000
+
+ENTRYPOINT ["/entrypoint.sh"]
+CMD []

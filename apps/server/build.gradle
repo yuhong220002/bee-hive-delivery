@@ -1,0 +1,182 @@
+plugins {
+    id 'java'
+    id 'jacoco'
+    id 'io.micronaut.application' version '4.6.1'
+}
+
+version = '1.0.0'
+group = 'com.xiaoyi'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // 1. Annotation Processors (Lombok MUST be first)
+    annotationProcessor 'org.projectlombok:lombok:1.18.42'
+    annotationProcessor platform("io.micronaut.platform:micronaut-platform:${micronautVersion}")
+    annotationProcessor 'io.micronaut:micronaut-inject-java'
+    annotationProcessor 'io.micronaut:micronaut-graal'
+    annotationProcessor 'io.micronaut.data:micronaut-data-processor'
+    annotationProcessor 'io.micronaut.validation:micronaut-validation-processor'
+    annotationProcessor 'io.micronaut.serde:micronaut-serde-processor'
+    annotationProcessor 'io.micronaut:micronaut-http-validation'
+
+    // 2. Implementation & Libraries
+    implementation platform("io.micronaut.platform:micronaut-platform:${micronautVersion}")
+    compileOnly 'org.projectlombok:lombok:1.18.42'
+
+    implementation 'io.micronaut:micronaut-runtime'
+    implementation 'io.micronaut:micronaut-http-server-netty'
+    implementation 'io.micronaut.serde:micronaut-serde-jackson'
+    implementation 'io.micronaut:micronaut-jackson-databind'
+    implementation 'io.micronaut.data:micronaut-data-hibernate-jpa'
+    implementation 'io.micronaut.flyway:micronaut-flyway'
+    implementation 'io.micronaut.sql:micronaut-jdbc-hikari'
+    implementation 'io.micronaut.validation:micronaut-validation'
+    implementation 'io.micronaut:micronaut-management'
+    implementation 'io.micronaut:micronaut-http-client'
+    implementation 'io.micronaut.security:micronaut-security-jwt'
+    implementation 'io.micronaut.problem:micronaut-problem-json'
+    implementation 'io.micronaut.micrometer:micronaut-micrometer-core'
+    implementation 'io.micrometer:micrometer-core'
+    implementation 'org.mindrot:jbcrypt:0.4'
+    implementation 'com.github.binarywang:weixin-java-cp:4.7.0'
+    implementation 'dev.langchain4j:langchain4j:1.12.2'
+    implementation 'dev.langchain4j:langchain4j-core:1.12.2'
+    implementation 'dev.langchain4j:langchain4j-http-client:1.12.2'
+    runtimeOnly 'dev.langchain4j:langchain4j-http-client-jdk:1.12.2'
+    implementation 'dev.langchain4j:langchain4j-open-ai:1.12.2'
+    implementation 'dev.langchain4j:langchain4j-anthropic:1.12.2'
+    implementation 'dev.langchain4j:langchain4j-google-ai-gemini:1.12.2'
+
+    implementation 'jakarta.validation:jakarta.validation-api'
+
+    runtimeOnly 'org.postgresql:postgresql'
+    runtimeOnly 'org.flywaydb:flyway-database-postgresql'
+    runtimeOnly 'io.micronaut.beanvalidation:micronaut-hibernate-validator'
+    runtimeOnly 'io.micronaut.micrometer:micronaut-micrometer-registry-prometheus'
+    runtimeOnly 'org.yaml:snakeyaml'
+    runtimeOnly 'ch.qos.logback:logback-classic:1.5.18'
+
+    // Reactor for streaming
+    implementation 'io.projectreactor:reactor-core:3.8.1'
+
+    // ULID for BaseModel IDs
+    implementation 'com.github.f4b6a3:ulid-creator:5.2.3'
+
+    // Cron expression parsing
+    implementation 'com.cronutils:cron-utils:9.2.1'
+    implementation 'org.apache.poi:poi-ooxml:5.4.1'
+    implementation 'org.apache.commons:commons-csv:1.14.1'
+    implementation 'com.qcloud:cos_api:5.6.265'
+    implementation 'com.tencentcloudapi:tencentcloud-sdk-java-sms:3.1.1448'
+
+    testImplementation platform("io.micronaut.platform:micronaut-platform:${micronautVersion}")
+    testImplementation 'io.micronaut.test:micronaut-test-junit5'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api'
+    testImplementation 'org.junit.jupiter:junit-jupiter-engine'
+    testImplementation 'org.junit.jupiter:junit-jupiter-params'
+    testImplementation 'org.mockito:mockito-core:5.21.0'
+    testImplementation 'org.mockito:mockito-junit-jupiter:5.21.0'
+    testRuntimeOnly 'com.h2database:h2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+micronaut {
+    testRuntime 'junit'
+    processing {
+        incremental true
+        annotations 'com.xiaoyi.*'
+    }
+}
+
+application {
+    mainClass = 'com.xiaoyi.XiaoyiGen2ServerApplication'
+}
+
+java {
+    sourceCompatibility = JavaVersion.toVersion('21')
+    targetCompatibility = JavaVersion.toVersion('21')
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    scanForTestClasses = false
+    reports.junitXml.required = false
+    reports.html.required = false
+}
+
+jacoco {
+    toolVersion = '0.8.11'
+}
+
+jacocoTestReport {
+    dependsOn test
+    reports {
+        xml.required = true
+        html.required = true
+        csv.required = false
+    }
+
+    afterEvaluate {
+        classDirectories.setFrom(files(classDirectories.files.collect {
+            fileTree(dir: it, include: [
+                'com/xiaoyi/site/**'
+            ], exclude: [
+                '**/dto/**',
+                '**/entity/**',
+                '**/config/**',
+                '**/Application.*'
+            ])
+        }))
+    }
+}
+
+jacocoTestCoverageVerification {
+    dependsOn jacocoTestReport
+
+    afterEvaluate {
+        classDirectories.setFrom(files(classDirectories.files.collect {
+            fileTree(dir: it, include: [
+                'com/xiaoyi/site/**'
+            ], exclude: [
+                '**/dto/**',
+                '**/entity/**',
+                '**/config/**',
+                '**/Application.*'
+            ])
+        }))
+    }
+
+    violationRules {
+        rule {
+            limit {
+                minimum = 0.80
+            }
+        }
+    }
+}
+
+check.dependsOn jacocoTestCoverageVerification
+
+tasks.register('shadowJar', Jar) {
+    group = 'build'
+    description = 'Builds a fat jar for deployment'
+    archiveClassifier = 'all'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    exclude 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA'
+    manifest {
+        attributes('Main-Class': application.mainClass.get())
+    }
+    from sourceSets.main.output
+    dependsOn configurations.runtimeClasspath
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-parameters')
+}

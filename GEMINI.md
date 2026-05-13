@@ -1,0 +1,1 @@
+/home/hyl/repository/xiaoyi-gen2/worktree/main/AGENTS.md

@@ -1,0 +1,558 @@
+{
+  "knowledgeItems": [
+    {
+      "id": "kb_001",
+      "question": "退换货规则是什么",
+      "answer": "收到商品7天内可申请退换货，商品需保持原包装完好，不影响二次销售。请在订单详情页点击\"申请售后\"提交退换货申请，客服将在1个工作日内审核处理。",
+      "keywords": [
+        "退换货",
+        "退货规则",
+        "怎么退货",
+        "退款"
+      ],
+      "category": "售后政策",
+      "enabled": true,
+      "createdAt": "2026-03-01",
+      "updatedAt": "2026-03-01"
+    },
+    {
+      "id": "kb_002",
+      "question": "如何查看物流信息",
+      "answer": "您可以在\"我的订单\"中找到对应订单，点击\"查看物流\"即可实时跟踪包裹状态。一般情况下，发货后24小时内会有物流更新。",
+      "keywords": [
+        "物流",
+        "快递",
+        "配送",
+        "发货",
+        "到哪了"
+      ],
+      "category": "配送相关",
+      "enabled": true,
+      "createdAt": "2026-03-01",
+      "updatedAt": "2026-03-05"
+    },
+    {
+      "id": "kb_003",
+      "question": "支持哪些支付方式",
+      "answer": "目前支持微信支付、支付宝、银联卡、信用卡以及花呗分期等多种支付方式，您可以在结算页面自由选择。",
+      "keywords": [
+        "支付",
+        "付款",
+        "花呗",
+        "信用卡",
+        "怎么付钱"
+      ],
+      "category": "购物指南",
+      "enabled": true,
+      "createdAt": "2026-03-01",
+      "updatedAt": "2026-03-10"
+    },
+    {
+      "id": "kb_004",
+      "question": "如何使用优惠券",
+      "answer": "在结算页面点击\"使用优惠券\"，输入或选择已有的优惠券即可抵扣相应金额。请注意优惠券的使用条件和有效期。",
+      "keywords": [
+        "优惠券",
+        "折扣",
+        "券",
+        "优惠码"
+      ],
+      "category": "购物指南",
+      "enabled": false,
+      "createdAt": "2026-03-01",
+      "updatedAt": "2026-03-15"
+    },
+    {
+      "id": "kb_005",
+      "question": "配送范围和运费标准",
+      "answer": "全国大部分地区均可配送，大陆地区满99元免运费，未满99元收取8元运费。偏远地区可能需要额外运费，具体以下单页面显示为准。",
+      "keywords": [
+        "运费",
+        "包邮",
+        "免运费",
+        "配送范围"
+      ],
+      "category": "配送相关",
+      "enabled": true,
+      "createdAt": "2026-03-20",
+      "updatedAt": "2026-03-20"
+    },
+    {
+      "id": "kb_006",
+      "question": "品牌创立背景和理念是什么",
+      "answer": "我们品牌创立于2018年，秉持\"自然科技，肌肤之悦\"的理念，致力于将天然植物精粹与现代护肤科技相结合，为亚洲女性提供安全、高效、悦享的护肤体验。",
+      "keywords": [
+        "品牌故事",
+        "创立",
+        "理念",
+        "背景",
+        "品牌介绍"
+      ],
+      "category": "品牌故事",
+      "enabled": true,
+      "createdAt": "2026-01-15",
+      "updatedAt": "2026-04-01"
+    },
+    {
+      "id": "kb_007",
+      "question": "核心成分玻尿酸的作用原理",
+      "answer": "我们采用的是小分子玻尿酸（水解透明质酸），分子量小于10kDa，能够渗透至真皮层。具有三重功效：即时补水锁水、促进胶原蛋白合成、修复皮肤屏障。临床测试显示使用4周后皮肤含水量提升42%。",
+      "keywords": [
+        "玻尿酸",
+        "透明质酸",
+        "成分",
+        "补水",
+        "保湿"
+      ],
+      "category": "产品知识",
+      "enabled": true,
+      "createdAt": "2026-02-10",
+      "updatedAt": "2026-04-05"
+    },
+    {
+      "id": "kb_008",
+      "question": "烟酰胺系列适合什么肤质",
+      "answer": "烟酰胺系列适合油性、混合性及暗沉肌肤。烟酰胺浓度控制在3%-5%，既能有效控油、提亮、淡化痘印，又不会刺激皮肤。敏感肌建议先在耳后做局部测试，无不适再全脸使用。",
+      "keywords": [
+        "烟酰胺",
+        "肤质",
+        "适合",
+        "油皮",
+        "美白",
+        "提亮"
+      ],
+      "category": "产品知识",
+      "enabled": true,
+      "createdAt": "2026-02-20",
+      "updatedAt": "2026-04-10"
+    },
+    {
+      "id": "kb_009",
+      "question": "新品抗皱面霜的核心卖点",
+      "answer": "抗皱面霜采用视黄醇+胜肽双重抗老配方。视黄醇促进细胞更新，六胜肽 relax 表情纹。搭配角鲨烷和神经酰胺修护屏障。质地轻盈不油腻，适合25+初抗老人群。临床测试4周细纹减少27%。",
+      "keywords": [
+        "抗皱",
+        "面霜",
+        "视黄醇",
+        "胜肽",
+        "新品",
+        "抗老"
+      ],
+      "category": "产品知识",
+      "enabled": true,
+      "createdAt": "2026-03-15",
+      "updatedAt": "2026-04-12"
+    },
+    {
+      "id": "kb_010",
+      "question": "春季焕新活动详情",
+      "answer": "春季焕新活动时间为4月1日-4月30日。活动内容：全场满199减30，满399减80；指定套装享7折；新用户首单立减50元。会员额外享双倍积分。部分爆款限量供应，售完即止。",
+      "keywords": [
+        "活动",
+        "春季",
+        "优惠",
+        "满减",
+        "折扣",
+        "焕新"
+      ],
+      "category": "品牌活动",
+      "enabled": true,
+      "createdAt": "2026-04-01",
+      "updatedAt": "2026-04-01"
+    },
+    {
+      "id": "kb_011",
+      "question": "会员日有哪些专属权益",
+      "answer": "每月8号为会员日，权益包括：全场商品9折起、限量试用装免费领取、积分兑换倍率提升至3倍、专属客服一对一咨询。黄金会员及以上还可参加新品优先试用活动。",
+      "keywords": [
+        "会员日",
+        "权益",
+        "会员",
+        "积分",
+        "专属"
+      ],
+      "category": "品牌活动",
+      "enabled": true,
+      "createdAt": "2026-03-01",
+      "updatedAt": "2026-04-08"
+    }
+  ],
+  "aiProducts": [
+    {
+      "id": "prod_001",
+      "photoAssetId": null,
+      "photo": "https://placehold.co/200x360/e2e8f0/64748b?text=Serum",
+      "name": "玻尿酸保湿精华液",
+      "description": "深层补水锁水，含有高浓度透明质酸和烟酰胺成分，适合干燥肌肤使用",
+      "pricing": "¥299",
+      "priceRedline": "¥199",
+      "creator": "管理员",
+      "updatedAt": "2026-04-01",
+      "link": "https://beauty.example.com/product/serum-500ml",
+      "triggerKeywords": [
+        "保湿",
+        "补水",
+        "精华",
+        "玻尿酸"
+      ],
+      "status": "ACTIVE",
+      "source": "MANUAL"
+    },
+    {
+      "id": "prod_002",
+      "photoAssetId": null,
+      "photo": "https://placehold.co/200x360/e2e8f0/64748b?text=Cleanser",
+      "name": "控油洁面乳",
+      "description": "清爽控油配方，深层清洁毛孔，调节肌肤水油平衡",
+      "pricing": "¥129",
+      "priceRedline": "¥89",
+      "creator": "管理员",
+      "updatedAt": "2026-04-02",
+      "link": "https://beauty.example.com/product/cleanser-100g",
+      "triggerKeywords": [
+        "洁面",
+        "控油",
+        "清洁"
+      ],
+      "status": "ACTIVE",
+      "source": "MANUAL"
+    },
+    {
+      "id": "prod_003",
+      "photoAssetId": null,
+      "photo": "https://placehold.co/200x360/e2e8f0/64748b?text=Mask",
+      "name": "胶原蛋白面膜套装",
+      "description": "医美术后可用，含丰富胶原蛋白，密集修护肌肤，提升肌肤弹性",
+      "pricing": "¥399",
+      "priceRedline": "¥299",
+      "creator": "批量导入",
+      "updatedAt": "2026-03-28",
+      "link": "https://beauty.example.com/product/mask-10pcs",
+      "triggerKeywords": [
+        "面膜",
+        "胶原",
+        "修护"
+      ],
+      "status": "ACTIVE",
+      "source": "IMPORT"
+    },
+    {
+      "id": "prod_004",
+      "photoAssetId": null,
+      "photo": "https://placehold.co/200x360/e2e8f0/64748b?text=Cream",
+      "name": "视黄醇抗皱面霜",
+      "description": "含有0.3%视黄醇复合物，有效抗皱淡纹，改善肌肤老化问题",
+      "pricing": "¥459",
+      "priceRedline": "¥359",
+      "creator": "管理员",
+      "updatedAt": "2026-03-20",
+      "link": "https://beauty.example.com/product/cream-50g",
+      "triggerKeywords": [
+        "抗皱",
+        "视黄醇",
+        "老化"
+      ],
+      "status": "INACTIVE",
+      "source": "MANUAL"
+    }
+  ],
+  "routeRules": [
+    {
+      "id": "rule_001",
+      "matchType": "EXACT",
+      "matchPattern": "1",
+      "routeTarget": "TRANSFER_HUMAN",
+      "replyContent": "",
+      "enabled": true,
+      "createdAt": "2026-04-01",
+      "updatedAt": "2026-04-01"
+    },
+    {
+      "id": "rule_002",
+      "matchType": "KEYWORD",
+      "matchPattern": "转人工",
+      "routeTarget": "TRANSFER_HUMAN",
+      "replyContent": "",
+      "enabled": true,
+      "createdAt": "2026-04-02",
+      "updatedAt": "2026-04-02"
+    },
+    {
+      "id": "rule_003",
+      "matchType": "REGEX",
+      "matchPattern": "订单号\\s*[A-Za-z0-9]+",
+      "routeTarget": "FIXED_REPLY",
+      "replyContent": "您好，已收到您的订单信息，正在为您查询中，请稍候。",
+      "enabled": true,
+      "createdAt": "2026-04-03",
+      "updatedAt": "2026-04-03"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act_001",
+      "name": "春季护肤季",
+      "description": "全场满300减50，再送精美护肤小样套装",
+      "link": "https://beauty.example.com/activity/spring-sale",
+      "startDate": "2026-03-01",
+      "endDate": "2026-04-30",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "act_002",
+      "name": "会员日专享",
+      "description": "会员双倍积分，专属优惠券限时领取",
+      "link": "https://beauty.example.com/activity/vip-day",
+      "createdAt": "2026-03-10",
+      "updatedAt": "2026-03-10"
+    },
+    {
+      "id": "act_003",
+      "name": "新品体验官招募",
+      "description": "免费申领新品试用装，晒图返全额定金",
+      "link": "https://beauty.example.com/activity/tester",
+      "createdAt": "2026-03-15",
+      "updatedAt": "2026-03-15"
+    }
+  ],
+  "handoverRules": {
+    "enableWorkTimeLimit": true,
+    "serviceStartTime": "09:00",
+    "serviceEndTime": "21:00",
+    "workdays": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+    ],
+    "offHoursMessage": "人工客服服务时间为周一至周日 9:00-21:00，当前不在服务时间内。请您留言，我们将在服务时间内尽快回复。",
+    "queueFullMessage": "当前排队人数较多，预计等待时间约 {wait_minutes} 分钟，请您耐心等候。",
+    "maxConcurrentPerAgent": 5,
+    "preTransferMessage": "正在为您转接人工客服，请稍候...",
+    "enableAutoSummary": true,
+    "greetingTemplate": "您好，AI客服已将以下客户转接给您。\n转接原因：{reason}\n对话轮数：{rounds}轮\n识别意图：{intent}\n请查看完整对话记录了解详情。"
+  },
+  "aiAgents": [
+    {
+      "id": "agent_001",
+      "tenantId": "t_001",
+      "agentCode": "DEFAULT",
+      "agentName": "默认客服Agent",
+      "personaId": "persona_001",
+      "replyStyleId": "style_001",
+      "status": "ENABLED",
+      "description": "标准客服机器人",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-04-01"
+    },
+    {
+      "id": "agent_002",
+      "tenantId": "t_001",
+      "agentCode": "VIP",
+      "agentName": "VIP客服Agent",
+      "personaId": "persona_002",
+      "replyStyleId": "style_002",
+      "status": "ENABLED",
+      "description": "VIP客户专属",
+      "createdTime": "2026-02-01",
+      "updatedTime": "2026-04-01"
+    }
+  ],
+  "aiReplyStyles": [
+    {
+      "id": "style_001",
+      "tenantId": "t_001",
+      "styleCode": "professional",
+      "styleName": "专业商务",
+      "category": "SYS_PRESET",
+      "description": "专业、严谨的回复风格",
+      "status": "ENABLED",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-01-01"
+    },
+    {
+      "id": "style_002",
+      "tenantId": "t_001",
+      "styleCode": "warm",
+      "styleName": "温暖亲切",
+      "category": "SYS_PRESET",
+      "description": "温暖、亲切的回复风格",
+      "status": "ENABLED",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-01-01"
+    },
+    {
+      "id": "style_003",
+      "tenantId": "t_001",
+      "styleCode": "concise",
+      "styleName": "简洁高效",
+      "category": "SYS_PRESET",
+      "description": "简洁、直接的回复风格",
+      "status": "DISABLED",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-01-01"
+    }
+  ],
+  "aiToolDefinitions": [
+    {
+      "id": "tool_001",
+      "tenantId": "t_001",
+      "toolCode": "SEARCH_KNOWLEDGE",
+      "toolName": "知识库搜索",
+      "riskLevel": "LOW",
+      "sideEffect": false,
+      "inputSchema": null,
+      "status": "ENABLED",
+      "description": "搜索行业知识库",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-01-01"
+    },
+    {
+      "id": "tool_002",
+      "tenantId": "t_001",
+      "toolCode": "QUERY_ORDER",
+      "toolName": "查询订单",
+      "riskLevel": "MEDIUM",
+      "sideEffect": false,
+      "inputSchema": null,
+      "status": "ENABLED",
+      "description": "查询用户订单信息",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-01-01"
+    },
+    {
+      "id": "tool_003",
+      "tenantId": "t_001",
+      "toolCode": "SEND_COUPON",
+      "toolName": "发放优惠券",
+      "riskLevel": "HIGH",
+      "sideEffect": true,
+      "inputSchema": null,
+      "status": "DISABLED",
+      "description": "向用户发放优惠券",
+      "createdTime": "2026-01-01",
+      "updatedTime": "2026-01-01"
+    }
+  ],
+  "agentToolGrants": {},
+  "apiConfigs": [
+    {
+      "id": "apicfg_001",
+      "name": "用户数据同步",
+      "sourceCompany": "爱美客",
+      "baseUrl": "https://api.imeik.com/v2/users",
+      "apiKey": "am••••1234",
+      "apiSecret": "••••••••",
+      "syncFrequency": "DAILY",
+      "syncTime": "02:00",
+      "dataTypes": [
+        "用户数据"
+      ],
+      "lastSyncAt": "2026-05-10 02:00:12",
+      "lastSyncStatus": "SUCCESS",
+      "status": "ACTIVE",
+      "remark": "每日凌晨同步用户注册与画像数据",
+      "createdAt": "2026-04-15 10:00:00",
+      "updatedAt": "2026-05-10 02:00:12"
+    },
+    {
+      "id": "apicfg_002",
+      "name": "订单数据同步",
+      "sourceCompany": "爱美客",
+      "baseUrl": "https://api.imeik.com/v2/orders",
+      "apiKey": "am••••1234",
+      "apiSecret": "••••••••",
+      "syncFrequency": "DAILY",
+      "syncTime": "02:30",
+      "dataTypes": [
+        "订单数据"
+      ],
+      "lastSyncAt": "2026-05-10 02:30:45",
+      "lastSyncStatus": "SUCCESS",
+      "status": "ACTIVE",
+      "remark": "同步订单、支付及退款数据",
+      "createdAt": "2026-04-16 09:00:00",
+      "updatedAt": "2026-05-10 02:30:45"
+    },
+    {
+      "id": "apicfg_003",
+      "name": "商品库存同步",
+      "sourceCompany": "爱美客",
+      "baseUrl": "https://api.imeik.com/v2/inventory",
+      "apiKey": "am••••1234",
+      "apiSecret": "••••••••",
+      "syncFrequency": "DAILY",
+      "syncTime": "03:00",
+      "dataTypes": [
+        "商品数据",
+        "库存数据"
+      ],
+      "lastSyncAt": "2026-05-09 03:00:45",
+      "lastSyncStatus": "FAILED",
+      "status": "ERROR",
+      "remark": "库存接口偶尔超时，需要关注",
+      "createdAt": "2026-04-20 14:30:00",
+      "updatedAt": "2026-05-09 03:00:45"
+    },
+    {
+      "id": "apicfg_004",
+      "name": "售后工单拉取",
+      "sourceCompany": "爱美客",
+      "baseUrl": "https://api.imeik.com/v1/after-sale",
+      "apiKey": "am••••1234",
+      "apiSecret": "••••••••",
+      "syncFrequency": "HOURLY",
+      "syncTime": "00:00",
+      "dataTypes": [
+        "售后数据"
+      ],
+      "lastSyncAt": "2026-05-10 09:00:03",
+      "lastSyncStatus": "SUCCESS",
+      "status": "ACTIVE",
+      "remark": "每小时同步售后工单，用于AI客服自动回复",
+      "createdAt": "2026-04-22 09:15:00",
+      "updatedAt": "2026-05-10 09:00:03"
+    },
+    {
+      "id": "apicfg_005",
+      "name": "营销活动数据",
+      "sourceCompany": "爱美客",
+      "baseUrl": "https://api.imeik.com/v2/marketing",
+      "apiKey": "am••••1234",
+      "apiSecret": "••••••••",
+      "syncFrequency": "DAILY",
+      "syncTime": "04:00",
+      "dataTypes": [
+        "营销数据"
+      ],
+      "lastSyncAt": "2026-05-10 04:00:08",
+      "lastSyncStatus": "SUCCESS",
+      "status": "ACTIVE",
+      "remark": "同步优惠券、活动等营销数据",
+      "createdAt": "2026-04-25 16:00:00",
+      "updatedAt": "2026-05-10 04:00:08"
+    },
+    {
+      "id": "apicfg_006",
+      "name": "会员积分同步",
+      "sourceCompany": "爱美客",
+      "baseUrl": "https://api.imeik.com/v2/members/points",
+      "apiKey": "am••••5678",
+      "apiSecret": "••••••••",
+      "syncFrequency": "MANUAL",
+      "syncTime": "00:00",
+      "dataTypes": [
+        "用户数据"
+      ],
+      "lastSyncAt": null,
+      "lastSyncStatus": null,
+      "status": "INACTIVE",
+      "remark": "尚未启用，等待正式密钥",
+      "createdAt": "2026-05-01 11:20:00",
+      "updatedAt": "2026-05-01 11:20:00"
+    }
+  ]
+}

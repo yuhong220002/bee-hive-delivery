@@ -1,0 +1,1 @@
+ALTER TABLE xy_user ADD COLUMN IF NOT EXISTS active_token_id VARCHAR(36);

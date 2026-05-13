@@ -1,0 +1,15 @@
+ARG UPSTREAM_BASE_IMAGE=eclipse-temurin:21-jre-jammy
+FROM ${UPSTREAM_BASE_IMAGE}
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV TZ=Asia/Shanghai
+ENV JAVA_OPTS="-Xmx1g -Xms512m -XX:+UseG1GC -XX:+UseContainerSupport -XX:MaxRAMPercentage=75.0"
+
+RUN groupadd -r xiaoyifly -g 999 && \
+    useradd -r -g xiaoyifly -u 999 -m -s /bin/bash xiaoyifly && \
+    mkdir -p /app /app/logs && \
+    chown -R xiaoyifly:xiaoyifly /app
+
+WORKDIR /app
+
+EXPOSE 29000
